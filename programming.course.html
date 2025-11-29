@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programming Courses - Farah's Learning Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="images/farahlogo.jpg" alt="Farah's Learning Studio Logo" />
+      <h2>Farah's Learning Studio</h2>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <a href="courses.html" class="dropbtn">Courses ▼</a>
+        <div class="dropdown-content">
+          <a href="programming.course.html" class="active">Programming</a>
+          <a href="science.html">Science</a>
+          <a href="design.html">Design</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="topbar">
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search programming topics..." />
+        <button type="button" onclick="searchSite()">Search</button>
+      </div>
+      <button id="theme-toggle">Dark Mode</button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Master Programming with Confidence</h1>
+      <p>From your first line of code to full-stack development — build real-world projects and become a skilled programmer at your own pace.</p>
+    </section>
+
+    <!-- Programming Videos Grid -->
+    <section class="experiments-section">
+      <h2>Explore Programming Languages</h2>
+      <div class="science-content">
+        <div class="experiment-item">
+          <h4>HTML Crash Course</h4>
+          <video controls>
+            <source src="images/htmlyt.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Understand the building blocks of every website — learn to structure pages with HTML and make your ideas come alive on the web.</p>
+        </div>
+        
+        <div class="experiment-item">
+          <h4>JavaScript Fundamentals</h4>
+          <video controls>
+            <source src="images/jsyt.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Dive into JavaScript and learn how to make websites interactive, dynamic, and smart — from variables to DOM manipulation.</p>
+        </div>
+        
+        <div class="experiment-item">
+          <h4>Python for Beginners</h4>
+          <video controls>
+            <source src="images/pythonyt.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Learn Python step-by-step — perfect for beginners who want to explore automation, AI, or data science in the future.</p>
+        </div>
+
+        <!-- New Videos -->
+        <div class="experiment-item">
+          <h4>C Programming</h4>
+          <video controls>
+            <source src="images/c.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Get a solid foundation in C — the language that shaped modern programming. Learn logic, syntax, and algorithmic thinking.</p>
+        </div>
+
+        <div class="experiment-item">
+          <h4>C++ Tutorial</h4>
+          <video controls>
+            <source src="images/c++V.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Take your coding to the next level with C++. Understand object-oriented programming and design efficient, modular code.</p>
+        </div>
+
+        <div class="experiment-item">
+          <h4>PHP Web Development</h4>
+          <video controls>
+            <source src="images/php.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Build powerful, data-driven websites using PHP — learn how server-side scripting connects the web together.</p>
+        </div>
+      </div>
+    </section>
+
+ 
+      
+   
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2025 Farah's Learning Studio</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com" target="_blank"><img src="images/Facebook.jpg" alt="Facebook"></a>
+        <a href="https://www.instagram.com" target="_blank"><img src="images/instagram.jpg" alt="Instagram"></a>
+        <a href="https://www.youtube.com" target="_blank"><img src="images/youtube.jpg" alt="YouTube"></a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

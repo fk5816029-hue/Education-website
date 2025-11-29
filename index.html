@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farah's Learning Studio - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!--SideBar-->
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="images/farahlogo.jpg" alt="Farah's Learning Studio Logo" />
+      <h2>Farah's Learning Studio</h2>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <div class="dropdown">
+        <a href="courses.html" class="dropbtn">Courses ▼</a>
+        <div class="dropdown-content">
+          <a href="programming.course.html">Programming</a>
+          <a href="science.html">Science</a>
+          <a href="design.html">Design</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      
+    </nav>
+  </aside>
+
+  <!--Main Section-->
+  <main class="main-content">
+    <header class="topbar">
+      <div class="search-container">
+        <input id="search-input" type="text" placeholder="Search..." />
+        <button onclick="searchSite()">Search</button>
+      </div>
+      <button id="theme-toggle">Dark Mode</button>
+    </header>
+
+    <!--Welcome Modal-->
+    <div id="welcomeModal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h2>Welcome to Farah's Learning Studio</h2>
+        <p>Embark on your learning journey with creative lessons and real-world knowledge!</p>
+        <button id="exploreBtn">Start Exploring</button>
+      </div>
+    </div>
+
+    <!--Hero Section-->
+    <section class="hero">
+      <h1>Grow Your Skills with Farah's Learning Studio!</h1>
+      <p>Explore programming, science, design, and English — all in one place to boost your confidence and creativity.</p>
+    </section>
+    <!-- Professional Slideshow Section -->
+    <div class="slideshow-container">
+      <div class="slide fade">
+        <img src="images/d1.webp" alt="Design">
+      </div>
+      <div class="slide fade">
+        <img src="images/s1.webp" alt="Science Experiments">
+      </div>
+      <div class="slide fade">
+        <img src="images/prog.jpg"  alt="Programming Courses">
+      </div>
+      <div class="slide fade">
+        <img src="images/e1.jpg" alt="English Language">
+      </div>
+      
+
+
+        <!--Articles Section-->
+    <section class="articles-section">
+      <h2>Inspirational Articles</h2>
+      <div class="article-grid">
+        <article class="article-card">
+          <h3>Building Confidence</h3>
+          <img src="images/self.jpg" alt="Leadership">
+          <div class="article-content">
+            <p class="article-expert">Confidence helps you express your ideas clearly and grow faster.</p>
+            <p class="article-full" style="display: none;">
+            Confidence isn’t something you’re born with — it’s built through experience and self-awareness. Set small goals, celebrate small wins, and step outside your comfort zone. The more challenges you face, the stronger your self-belief becomes.
+            </p>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read More →</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <h3>Effective Study Habits</h3>
+          <img src="images/effective.webp" alt="Time Management">
+          <div class="article-content">
+            <p class="article-excerpt">Smart studying beats long hours of studying — here’s how to make learning efficient.</p>
+            <p class="article-full" style="display: none;">
+            Create a calm study space, remove distractions, and use techniques like mind mapping and spaced repetition. Study at the same time every day to build discipline. Quality beats quantity — focus for short, productive bursts and take mindful breaks.
+            </p>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read More →</button>
+          </div>
+        </article>
+        
+        <article class="article-card">
+          <h3>The Power of Creativity</h3>
+          <img src="images/creativity.png" alt="Programming">
+          <div class="article-content">
+            <p class="article-excerpt">Creativity isn’t just for artists — it’s a way to solve problems and see new possibilities.</p>
+            <p class="article-full" style="display: none;">
+            Whether you’re designing a website or writing an essay, creativity helps you think differently. Try journaling, sketching, or brainstorming without judging your ideas. The more you practice creative thinking, the more innovative your mind becomes.
+            </p>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read More →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <br><br>
+      
+    <!--Audio Section -->
+    <section class="audio-section">
+      <h3>Relax and Learn with Our Study Tune</h3>
+      <audio controls >
+        <source src="images/audioV.mp3" type="audio/mp3">
+        Your browser does not support the audio tag.
+      </audio>
+    </section>
+
+
+    <!-- Course Highlights Section -->
+    <section class="course-highlights">
+      <h2>Explore Our Top Courses</h2>
+      <div class="highlight-grid">
+        <div class="highlight-card">
+          <img src="images/p1.jpg" alt="Programming">
+          <h3>Programming</h3>
+          <p>Code with confidence — from basics to real-world projects.</p>
+          <a href="p.course.html" class="highlight-btn">Start Learning</a>
+        </div>
+        
+        <div class="highlight-card">
+          <img src="images/e12.jpg" alt="English">
+          <h3>English Language</h3>
+          <p>Build fluent communication and professional writing skills.</p>
+          <a href="english.html" class="highlight-btn">Start Learning</a>
+        </div>
+        
+        <div class="highlight-card">
+          <img src="images/s12.jpg" alt="Science">
+          <h3>Science</h3>
+          <p>Dive into experiments and learn how the world really works.</p>
+          <a href="science.html" class="highlight-btn">Start Learning</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© 2025 Farah's Learning Studio</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com" target="_blank">
+          <img src="images/Facebook.jpg" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com" target="_blank">
+          <img src="images/instagram.jpg" alt="Instagram">
+        </a>
+        <a href="https://www.youtube.com" target="_blank">
+          <img src="images/youtube.jpg" alt="YouTube">
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Article Detail Modal -->
+  <div id="articleModal" class="modal article-modal">
+    <div class="modal-content article-modal-content">
+      <span class="close-btn article-close-btn">&times;</span>
+      <div class="article-modal-header">
+        <h2 id="modalArticleTitle">Article Title</h2>
+        <div class="article-modal-meta">
+          <span id="modalArticleDate">Published on: January 20, 2025</span>
+          <span id="modalArticleCategory">Category: Education</span>
+        </div>
+      </div>
+      
+      <div class="article-modal-image">
+        <img id="modalArticleImage" src="" alt="Article Image">
+      </div>
+      
+      <div class="article-modal-body" id="modalArticleContent">
+        <!-- Article content will be loaded here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

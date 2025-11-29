@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Science Courses - Farah's Learning Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="images/farahlogo.jpg" alt="Farah's Learning Studio Logo" />
+      <h2>Farah's Learning Studio</h2>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <a href="courses.html" class="dropbtn">Courses ▼</a>
+        <div class="dropdown-content">
+          <a href="programming.course.html">Programming</a>
+          <a href="science.html" class="active">Science</a>
+          <a href="design.html">Design</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="topbar">
+      <div class="search-container">
+        <input id="search-input" type="text" placeholder="Search science topics..." />
+        <button onclick="searchSite()">Search</button>
+      </div>
+      <button id="theme-toggle">Dark Mode</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Explore the Wonders of Science & Mathematics</h1>
+      <p>Uncover the secrets of the universe — from atoms to galaxies. Learn through interactive lessons, videos, and hands-on experiments designed to make science fun and easy to understand.</p>
+    </section>
+
+    <!-- Science Subjects & Videos - 6 Videos -->
+    <section class="experiments-section">
+      <h2>Interactive Science Lessons</h2>
+      <div class="science-content">
+        <!-- Physics -->
+        <div class="experiment-item">
+          <h4>Physics in Action</h4>
+          <video controls width="100%">
+            <source src="images/physicsV.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Discover how motion, energy, and forces shape our world — learn the science behind gravity, light, and electricity with real-life demonstrations.</p>
+        </div>
+        
+        <!-- Chemistry -->
+        <div class="experiment-item">
+          <h4>Chemistry Experiment</h4>
+          <video controls width="100%">
+            <source src="images/chemistryyt.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Mix, react, and explore! Understand how elements interact and create fascinating chemical reactions that power life and technology.</p>
+        </div>
+        
+        <!-- Biology -->
+        <div class="experiment-item">
+          <h4>Biology Discovery</h4>
+          <video controls width="100%">
+            <source src="images/bioV.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Dive into the world of living organisms — explore cells, human anatomy, and the incredible diversity of life on Earth.</p>
+        </div>
+
+        <!-- Astronomy -->
+        <div class="experiment-item">
+          <h4>Journey Through Astronomy</h4>
+          <video controls width="100%">
+            <source src="images/realastro.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Travel across the cosmos! Explore stars, planets, black holes, and the mysteries of our expanding universe.</p>
+        </div>
+
+        <!-- Geography -->
+        <div class="experiment-item">
+          <h4>Geography & Earth Systems</h4>
+          <video controls width="100%">
+            <source src="images/astronmoy.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>Understand how Earth works — study its landforms, climate zones, and the natural forces that shape our planet.</p>
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2025 Farah's Learning Studio</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com" target="_blank"><img src="images/Facebook.jpg" alt="Facebook"></a>
+        <a href="https://www.instagram.com" target="_blank"><img src="images/instagram.jpg" alt="Instagram"></a>
+        <a href="https://www.youtube.com" target="_blank"><img src="images/youtube.jpg" alt="YouTube"></a>
+      </div>
+    </footer>
+  </main> 
+
+  <script src="script.js"></script>
+</body>
+</html>

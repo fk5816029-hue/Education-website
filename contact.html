@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farah's Learning Studio - Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="images/farahlogo.jpg" alt="Farah's Learning Studio Logo" />
+      <h2>Farah's Learning Studio</h2>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <a href="courses.html" class="dropbtn">Courses ▼</a>
+        <div class="dropdown-content">
+          <a href="programming.course.html">Programming</a>
+          <a href="science.html">Science</a>
+           <a href="design.html">Design</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="topbar">
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search..." />
+        <button type="button" onclick="searchSite()">Search</button>
+      </div>
+      <button id="theme-toggle">Dark Mode</button>
+    </div>
+
+    <!-- Contact Info -->
+    <section class="contact-section">
+      <h1>Get in Touch with Farah's Learning Studio</h1>
+      <p>Have a question, need support, or just want to share your ideas? Our team is always excited to connect with learners and educators from around the world.</p>
+
+      <div class="contact-info">
+        <div class="info-card">
+          <div class="contact-icon"></div>
+          <h3>Email</h3>
+          <p>support@farahlearningstudio.com</p>
+        </div>
+        <div class="info-card">
+          <div class="contact-icon"></div>
+          <h3>Phone</h3>
+          <p>+92 316 8565268</p>
+        </div>
+        <div class="info-card">
+          <div class="contact-icon"></div>
+          <h3>Studio Address</h3>
+          <p>Farah's Learning Studio, Near Imtiaz Mega Mart, Gulberg Green, Islamabad, Pakistan</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback Form -->
+    <section class="feedback-section">
+      <div class="feedback-container">
+        <h2>We’d Love Your Feedback</h2>
+        <p>Your opinions help us grow! Let us know how we can make your learning journey even better.</p>
+
+        <form id="feedbackForm">
+          <div class="form-group">
+            <label for="feedbackName">Your Name</label>
+            <input type="text" id="feedbackName" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="comments">Your Comments</label>
+            <textarea id="comments" rows="4" placeholder="Write your feedback here..." required></textarea>
+          </div>
+
+          <div class="rating-section">
+            <label>Rate Your Experience</label>
+            <div class="star-rating">
+              <span class="star" data-value="1">★</span>
+              <span class="star" data-value="2">★</span>
+              <span class="star" data-value="3">★</span>
+              <span class="star" data-value="4">★</span>
+              <span class="star" data-value="5">★</span>
+              <span class="rating-text">Select rating</span>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit Feedback</button>
+        </form>
+
+        <div id="feedbackMessage" class="message"></div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2025 Farah's Learning Studio</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com" target="_blank"><img src="images/Facebook.jpg" alt="Facebook"></a>
+        <a href="https://www.instagram.com" target="_blank"><img src="images/instagram.jpg" alt="Instagram"></a>
+        <a href="https://www.youtube.com" target="_blank"><img src="images/youtube.jpg" alt="YouTube"></a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
